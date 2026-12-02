@@ -4,269 +4,329 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Keefer Law Firm</title>
+    <title>Keefer Law Firm PLC</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="page">
-
-    <!-- HEADER -->
-    <header class="site-header">
-        <div class="header-inner">
-            <a href="#" class="logo">
-                <img src="images/logo.png" alt="Keefer Law Firm PLC">
-            </a>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <img src="images/logo.png" alt="Keefer Law Firm">
+            </div>
 
             <div class="phone">
-                <p class="call-label">CALL OUR OFFICES NOW!</p>
+                <h3>CALL OUR OFFICES NOW!</h3>
                 <a href="tel:5404336906">540.433.6906</a>
                 <p>Get Your Questions Answered Fast</p>
             </div>
         </div>
     </header>
 
-    <!-- NAVIGATION -->
-    <nav class="navigation">
-        <div class="nav-inner">
-            <a class="active" href="#">HOME</a>
-            <a href="#">BIOGRAPHY</a>
-            <a href="#">BLOG</a>
-            <a href="#">AREAS WE SERVE</a>
-            <a href="#">LIBRARY</a>
-            <a href="#">CONTACT</a>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <button class="menu-toggle" onclick="toggleMenu()">
+                <img src="images/responsive_menu_icon.png" alt="">
+                MENU
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a class="active" href="#">HOME</a></li>
+                <li><a href="#">BIOGRAPHY</a></li>
+                <li><a href="#">BLOG</a></li>
+                <li><a href="#">AREAS WE SERVE</a></li>
+                <li><a href="#">LIBRARY</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </ul>
         </div>
     </nav>
 
-    <!-- TOP BANNERS -->
-    <section class="hero">
+    <main>
 
-        <div class="banner">
-            <img src="images/gurantee_banner.gif" alt="Over 30 years of experience">
-            <a href="#" class="banner-button">
-                Learn About Our Law Office ▶
-            </a>
-        </div>
+        <!-- Hero Section -->
+        <section class="hero">
 
-        <div class="question-card">
-
-            <div class="question-heading">
-                <h2>QUESTIONS?</h2>
-                <h3>Have a <strong>Question</strong><br>About Your Case?</h3>
+            <div class="hero-image">
+                <img src="images/gurantee_banner.gif" alt="Guarantee Banner">
             </div>
 
-            <p class="intro">
-                Enter your information and get your questions answered quickly
-                and discreetly or call us at: <b>540.433.6906</b>
-            </p>
+            <div class="question-form">
 
-            <form>
-                <div class="form-row">
-                    <label for="name">NAME:</label>
-                    <input id="name" type="text">
+                <div class="form-heading">
+                    <h2>
+                        <span>QUESTIONS?</span>
+                        Have a <strong>Question About Your Case?</strong>
+                    </h2>
+
+                    <p>
+                        Enter your information and get your questions
+                        answered quickly and discreetly or call us at:
+                        <b>540.433.6906</b>
+                    </p>
                 </div>
 
-                <div class="form-row">
-                    <label for="email">EMAIL:</label>
-                    <input id="email" type="email">
-                </div>
+                <form action="#" method="post">
 
-                <div class="form-row">
-                    <label for="phone-number">PHONE:</label>
-                    <input id="phone-number" type="tel">
-                </div>
+                    <div class="input-row">
+                        <label for="name">NAME:</label>
+                        <input type="text" id="name" name="name">
+                    </div>
 
-                <img class="confidential"
-                     src="images/confidential.png"
-                     alt="Confidential">
+                    <div class="input-row">
+                        <label for="email">EMAIL:</label>
+                        <input type="email" id="email" name="email">
+                    </div>
 
-                <textarea placeholder="Tell us about your case here..."></textarea>
+                    <div class="input-row">
+                        <label for="phoneNumber">PHONE:</label>
+                        <input type="tel" id="phoneNumber" name="phone">
+                    </div>
 
-                <div class="form-bottom">
-                    <em>100% Privacy Guaranteed</em>
-                    <button type="submit">Ask Us About Your Case ▶</button>
-                </div>
-            </form>
-        </div>
+                    <img class="confidential"
+                         src="images/confidential.png"
+                         alt="Confidential">
 
-    </section>
+                    <textarea name="message"
+                        placeholder="Tell us about your case here..."></textarea>
 
-    <!-- THREE FEATURE COLUMNS -->
-    <section class="features">
+                    <div class="form-bottom">
+                        <span>100% Privacy Guaranteed</span>
+                        <button type="submit" class="red-button">
+                            Ask Us About Your Case <b>▶</b>
+                        </button>
+                    </div>
 
-        <!-- DUI -->
-        <article class="feature dui">
-            <h2>CHARGED WITH <span>DUI?</span></h2>
-            <h3>FREE CASE EVALUATION</h3>
+                </form>
+            </div>
+        </section>
 
-            <div class="dui-content">
+        <!-- Feature Section -->
+        <section class="features">
+
+            <!-- DUI -->
+            <article class="feature dui">
+                <h2>CHARGED WITH <em>DUI?</em></h2>
+                <h3>FREE CASE EVALUATION</h3>
+
+                <img src="images/paste_board.gif"
+                     alt="Case Evaluation"
+                     class="clipboard">
+
                 <p>
                     Being charged with a DUI can be scary.
                     Get the help you deserve.
-                    <br><br>
-                    Click here to let us know how we can help you with your case.
                 </p>
 
-                <img src="images/paste_board.gif" alt="Case evaluation checklist">
-            </div>
+                <p>
+                    Click here to let us know how we can help
+                    you with your case.
+                </p>
 
-            <a href="#" class="red-button">CLICK HERE ▶</a>
-        </article>
-
-        <!-- BLOG AND RESULTS -->
-        <div class="middle-features">
-
-            <article class="feature blog">
-                <img src="images/pic1.gif" alt="Law Blog">
-                <h2>LAW <span>BLOG</span></h2>
-                <p>Learn more about<br>Virginia Traffic Laws.</p>
-                <a href="#" class="red-button">CLICK HERE ▶</a>
+                <a href="#" class="red-button">
+                    CLICK HERE <b>▶</b>
+                </a>
             </article>
 
-            <article class="feature results">
-                <img src="images/qqq.gif" alt="Case Results">
-                <h2>CASE <span>RESULTS</span></h2>
-                <p>See how we help our clients.<br>Read our latest case results.</p>
-                <a href="#" class="red-button">CLICK HERE ▶</a>
+            <!-- Middle Features -->
+            <div class="middle-features">
+
+                <article class="mini-feature">
+                    <div>
+                        <h2>LAW <span>BLOG</span></h2>
+                        <p>
+                            Learn more about<br>
+                            Virginia Traffic Laws.
+                        </p>
+                        <a href="#" class="red-button">
+                            CLICK HERE <b>▶</b>
+                        </a>
+                    </div>
+
+                    <img src="images/pic1.gif"
+                         alt="Law Blog">
+                </article>
+
+                <article class="mini-feature">
+                    <div>
+                        <h2>CASE <span>RESULTS</span></h2>
+                        <p>
+                            See how we help our clients.
+                            Read our latest case results.
+                        </p>
+                        <a href="#" class="red-button">
+                            CLICK HERE <b>▶</b>
+                        </a>
+                    </div>
+
+                    <img src="images/order_icon.gif"
+                         alt="Case Results">
+                </article>
+
+            </div>
+
+            <!-- Credentials -->
+            <article class="feature credentials">
+
+                <div class="credential-images">
+                    <img src="images/avo_rating_large.gif"
+                         alt="Avvo Rating">
+
+                    <img src="images/national_college_large.gif"
+                         alt="National College">
+                </div>
+
+                <h2>CERTIFICATES &amp;<br>
+                    <em>CREDENTIALS</em>
+                </h2>
+
+                <p>
+                    Keefer Law Firm has protected the rights
+                    of Virginians for over 30 years.
+                </p>
+
+                <a href="#" class="red-button">
+                    LEARN MORE <b>▶</b>
+                </a>
+
             </article>
 
-        </div>
+        </section>
 
-        <!-- CREDENTIALS -->
-        <article class="feature credentials">
+        <!-- Lower Content -->
+        <section class="lower-content">
 
-            <div class="awards">
-                <img src="images/avo_rating_large.gif" alt="Avvo Rating">
-                <img src="images/national_college_large.gif" alt="National College">
-            </div>
+            <!-- Left Sidebar -->
+            <aside class="left-sidebar">
 
-            <h2>CERTIFICATES &amp;<br>CREDENTIALS</h2>
+                <h2>PRACTICE <em>AREAS</em></h2>
 
-            <p>
-                Keefer Law Firm has protected the rights
-                of Virginians for over 30 years.
-            </p>
+                <ul class="practice-list">
 
-            <a href="#" class="red-button">LEARN MORE ▶</a>
-        </article>
+                    <li>
+                        <a href="#">
+                            <strong>DUI &amp; DWI</strong>
+                            <span>LEARN MORE <b>▶</b></span>
+                        </a>
+                    </li>
 
-    </section>
+                    <li>
+                        <a href="#">
+                            <strong>RECKLESS DRIVING</strong>
+                            <span>LEARN MORE <b>▶</b></span>
+                        </a>
+                    </li>
 
-    <!-- LOWER CONTENT -->
-    <main class="lower-content">
+                    <li>
+                        <a href="#">
+                            <strong>SPEEDING TICKETS</strong>
+                            <span>LEARN MORE <b>▶</b></span>
+                        </a>
+                    </li>
 
-        <!-- LEFT SIDEBAR -->
-        <aside class="practice">
+                    <li>
+                        <a href="#">
+                            <strong>TRAFFIC VIOLATIONS</strong>
+                            <span>LEARN MORE <b>▶</b></span>
+                        </a>
+                    </li>
 
-            <h2>PRACTICE <span>AREAS</span></h2>
+                </ul>
 
-            <a href="#" class="practice-link">
-                <strong>DUI &amp; DWI</strong>
-                <small>LEARN MORE ▶</small>
-            </a>
+                <h2 class="learn-heading">
+                    LEARN <em>MORE</em> ABOUT
+                </h2>
 
-            <a href="#" class="practice-link">
-                <strong>RECKLESS DRIVING</strong>
-                <small>LEARN MORE ▶</small>
-            </a>
+                <p class="menu-area">
+                    MENU<br>
+                    AREA<br>
+                    HERE
+                </p>
 
-            <a href="#" class="practice-link">
-                <strong>SPEEDING TICKETS</strong>
-                <small>LEARN MORE ▶</small>
-            </a>
+            </aside>
 
-            <a href="#" class="practice-link">
-                <strong>TRAFFIC VIOLATIONS</strong>
-                <small>LEARN MORE ▶</small>
-            </a>
+            <!-- Main Content -->
+            <article class="main-content">
 
-            <h2 class="learn-more">LEARN <span>MORE</span> ABOUT</h2>
+                <h1>&lt;H1&gt; PAGE TITLE HERE</h1>
 
-            <div class="menu-placeholder">
-                MENU<br>AREA<br>HERE
-            </div>
+                <p>
+                    Asunt in anim aute iure in reprehenderit in
+                    voluptate velit esse cillum dolore eu fugiat
+                    nulla pariatur. Excepteur sint occaecat
+                    cupidatat non proident, sunt in anim id est
+                    laborum. Allamco laboris nisi ut aliquip ex
+                    ea commodo consequat. Aset velit esse cillum
+                    dolore eu fugiat nulla pariatur.
+                </p>
 
-        </aside>
+                <p>
+                    Excepteur sint occaecat cupidatat non
+                    proident, sunt in anim aute irure dolor in
+                    reprehenderit in voluptate velit esse cillum
+                    dolore eu fugiat nulla pariatur.
+                </p>
 
-        <!-- MAIN ARTICLE -->
-        <article class="page-article">
+            </article>
 
-            <h1>&lt;H1&gt; PAGE TITLE HERE</h1>
+            <!-- Right Sidebar -->
+            <aside class="right-sidebar">
 
-            <p>
-                Asunt in anim uis aute irure dolor in reprehenderit
-                in voluptate velit esse cillum dolore eu fugiat nulla
-                pariatur. Excepteur sint occaecat cupidatat non proident,
-                sunt in culpa qui officia deserunt mollit anim id est
-                laborum. Allamo laboris nisi ut aliquip ex ea commodo
-                consequat. Aser velit esse cillum dolore eu fugiat nulla
-                pariatur. Excepteur sint occaecat cupidatat non proident,
-                sunt in culpa qui officia deserunt mollit anim id est
-                laborum. Asunt in anim uis aute irure dolor in
-                reprehenderit in voluptate velit esse cillum dolore eu
-                fugiat nulla pariatur. Excepteur sint occaecat cupidatat
-                non proident, sunt in culpa qui officia deserunt mollit
-                anim id est laborum.
-            </p>
-
-        </article>
-
-        <!-- RIGHT SIDEBAR -->
-        <aside class="right-sidebar">
-
-            <section class="side-item">
-                <h2>CLIENT<br><span>TESTIMONIALS</span></h2>
-                <p>Read what others say about Keefer Law Firm.</p>
-                <a href="#" class="red-button">CLICK HERE ▶</a>
-            </section>
-
-            <section class="side-item">
-                <h2>DOWNLOAD<br><span>FREE REPORTS</span></h2>
-                <p>Discover the truth about Virginia Law.</p>
-                <a href="#" class="red-button">CLICK HERE ▶</a>
-            </section>
-
-            <section class="side-item">
-                <h2>CONTACT <span>OUR<br>OFFICES</span></h2>
-                <p>Get your questions answered right now.</p>
-                <a href="#" class="red-button">CLICK HERE ▶</a>
-            </section>
-
-            <div class="sidebar-awards">
-                <img src="images/avo_rating_large.gif" alt="Avvo Rating">
-                <img src="images/national_college_large.gif" alt="National College">
-            </div>
-
-            <section class="follow">
-                <h2>FOLLOW <span>US</span></h2>
-
-                <div class="social-icons">
-                    <a href="#">
-                        <img src="images/fb_icon.gif" alt="Facebook">
-                    </a>
-
-                    <a href="#">
-                        <img src="images/google_icon.gif" alt="Google Plus">
-                    </a>
-
-                    <a href="#">
-                        <img src="images/twitter_icon.gif" alt="Twitter">
-                    </a>
-
-                    <a href="#">
-                        <img src="images/linked_icon.gif" alt="LinkedIn">
+                <div class="side-box">
+                    <h2>CLIENT<br><em>TESTIMONIALS</em></h2>
+                    <p>Read what others say about Keefer Law Firm.</p>
+                    <a href="#" class="red-button">
+                        CLICK HERE <b>▶</b>
                     </a>
                 </div>
-            </section>
 
-        </aside>
+                <div class="side-box">
+                    <h2>DOWNLOAD<br><em>FREE REPORTS</em></h2>
+                    <p>Discover the truth about Virginia Law.</p>
+                    <a href="#" class="red-button">
+                        CLICK HERE <b>▶</b>
+                    </a>
+                </div>
+
+                <div class="side-box">
+                    <h2>CONTACT <em>OUR<br>OFFICES</em></h2>
+                    <p>Get your questions answered right now.</p>
+                    <a href="#" class="red-button">
+                        CLICK HERE <b>▶</b>
+                    </a>
+                </div>
+
+                <div class="side-awards">
+                    <img src="images/avo_rating_large.gif"
+                         alt="Avvo Rating">
+
+                    <img src="images/national_college_large.gif"
+                         alt="National College">
+                </div>
+
+                <div class="social">
+                    <h2>FOLLOW <em>US</em></h2>
+
+                    <div class="social-icons">
+                        <a href="#"><img src="images/fb_icon.gif" alt="Facebook"></a>
+                        <a href="#"><img src="images/google_icon.gif" alt="Google"></a>
+                        <a href="#"><img src="images/twitter_icon.gif" alt="Twitter"></a>
+                        <a href="#"><img src="images/linked_icon.gif" alt="LinkedIn"></a>
+                    </div>
+                </div>
+
+            </aside>
+
+        </section>
 
     </main>
 
-    <!-- FOOTER WILL BE ADDED IN NEXT STEP -->
-    <div class="footer-line"></div>
-
-</div>
+    <script>
+        function toggleMenu() {
+            document.getElementById("navLinks").classList.toggle("show");
+        }
+    </script>
 
 </body>
 </html>
